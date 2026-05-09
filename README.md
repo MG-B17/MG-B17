@@ -87,7 +87,11 @@ from pedometer sensors to Gemini API..
     <td><code>Flutter</code> <code>Bloc</code> <code>Dio</code></td>
   </tr>
 </table>
+
+
 ---
+
+
 ## Experience
 
 **Flutter Intern** · [Cellula Technologies](https://cellula.tech)
