@@ -1,91 +1,51 @@
 <div align="center">
 
-<h1>Mostafa Galal El Bakri</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F62FE,100:00B4D8&height=120&section=header&text=&animation=fadeIn" width="100%"/>
 
-<p>
-  <strong>Flutter Developer</strong> &nbsp;·&nbsp; <strong>Software Engineer</strong> &nbsp;·&nbsp; Mansoura University '26
-</p>
+# Mostafa Galal
 
-<p>
-Building production-grade cross-platform apps with clean architecture,<br/>
-offline-first patterns, and AI integrations. Comfortable across the full Flutter stack —<br/>
-from pedometer sensors to Gemini API.
-</p>
+**Flutter Developer · Software Engineer**
 
-<p>
-  <img src="https://img.shields.io/badge/status-available%20July%202026-2e7d32?style=flat-square&labelColor=e8f5e9" alt="Available July 2026"/>
-</p>
+*Building scalable, high-performance mobile experiences with clean architecture*
 
-<p>
-  <a href="https://www.linkedin.com/in/mostafa-galal-17-m">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://mgb-17.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/>
-  </a>&nbsp;
-  <a href="mailto:mostafagalalbakri@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://github.com/MG-B17">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-</p>
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-galal-17-m)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://mgb-17.netlify.app)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mostafagalalbakri@gmail.com)
 </div>
+
+## About
+
+Building production-grade cross-platform apps with clean architecture,
+offline-first patterns, and AI integrations. Comfortable across the full Flutter stack
+from pedometer sensors to Gemini API..
 
 ---
 
 ## Tech Stack
 
-<table>
-  <tr>
-    <td align="center" width="100"><strong>Mobile</strong></td>
-    <td>
-      <a href="https://flutter.dev"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="32" height="32" alt="Flutter"/></a>&nbsp;&nbsp;
-      <a href="https://dart.dev"><img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" width="32" height="32" alt="Dart"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Backend</strong></td>
-    <td>
-      <a href="https://firebase.google.com"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="32" height="32" alt="Firebase"/></a>&nbsp;&nbsp;
-      <a href="https://www.python.org"><img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" width="32" height="32" alt="Python"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Data</strong></td>
-    <td>
-      <a href="https://www.sqlite.org"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" width="32" height="32" alt="SQLite"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Tools</strong></td>
-    <td>
-      <a href="https://git-scm.com"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="32" height="32" alt="Git"/></a>&nbsp;&nbsp;
-      <a href="https://figma.com"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="32" height="32" alt="Figma"/></a>&nbsp;&nbsp;
-      <a href="https://postman.com"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="32" height="32" alt="Postman"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Architecture</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Clean%20Architecture-5C6BC0?style=flat-square"/>&nbsp;
-      <img src="https://img.shields.io/badge/MVVM-3949AB?style=flat-square"/>&nbsp;
-      <img src="https://img.shields.io/badge/SOLID-26A69A?style=flat-square"/>&nbsp;
-      <img src="https://img.shields.io/badge/Offline--First-FF6F00?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>State</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Bloc-2775D0?style=flat-square&logo=flutter&logoColor=white"/>&nbsp;
-      <img src="https://img.shields.io/badge/Cubit-1565C0?style=flat-square&logo=flutter&logoColor=white"/>&nbsp;
-      <img src="https://img.shields.io/badge/Provider-00897B?style=flat-square&logo=flutter&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+### Mobile & Frontend
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+### State Management
+![Bloc/Cubit](https://img.shields.io/badge/Bloc%2FCubit-2775D0?style=flat-square&logo=flutter&logoColor=white)
+![Provider](https://img.shields.io/badge/Provider-00897B?style=flat-square&logo=flutter&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-1565C0?style=flat-square&logo=flutter&logoColor=white)
+
+### Backend & Cloud
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6F00?style=flat-square&logo=fastapi&logoColor=white)
+![Dio](https://img.shields.io/badge/Dio-00B4D8?style=flat-square&logo=dart&logoColor=white)
+
+### Architecture & Tooling
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-5C6BC0?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID%20Principles-26A69A?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ---
+
 
 ## Projects
 
@@ -116,32 +76,39 @@ from pedometer sensors to Gemini API.
   </tr>
   <tr>
     <td>🕌</td>
-    <td><strong><a href="https://github.com/MG-B17">Muslim App</a></strong></td>
+    <td><strong><a href="https://github.com/MG-B17/Quran-App.git">Muslim App</a></strong></td>
     <td>Quran app — Arabic/English translations, prayer times, daily Adhkar, 200+ reciters, offline Sqflite storage</td>
     <td><code>Flutter</code> <code>Cubit</code> <code>Sqflite</code></td>
   </tr>
   <tr>
     <td>🎬</td>
-    <td><strong><a href="https://github.com/MG-B17">Movie App</a></strong></td>
+    <td><strong><a href="https://github.com/MG-B17/Movia-App.git">Movie App</a></strong></td>
     <td>Movie browser — listings, details, search, Bloc state management, Dio API integration</td>
     <td><code>Flutter</code> <code>Bloc</code> <code>Dio</code></td>
   </tr>
 </table>
+---
+## Experience
 
-> Update the Muslim App and Movie App links once the repos are public.
+**Flutter Intern** · [Cellula Technologies](https://cellula.tech)
+`Feb 2025 – Apr 2025` · Remote
+
+**Mobile Development Trainee** · Information Technology Institute (ITI)
+`Jul 2025 – Sep 2025`
 
 ---
 
-## Experience & Education
+## Education
 
-| | Role | Where | When |
-|---|---|---|---|
-| 🏢 | Flutter Intern | Cellula Technologies · Remote | Feb – Apr 2025 |
-| 🎓 | Mobile Development Trainee | Information Technology Institute (ITI) | Jul – Sep 2025 |
-| 🏛 | B.Sc. Computer & Information Science | Mansoura University | 2022 – 2026 |
+**B.Sc. Computer & Information Science**
+Mansoura University · `2022 – 2026`
 
 ---
 
 <div align="center">
-  <sub>📍 Mansoura, Egypt &nbsp;·&nbsp; Open to internships, collaborations, and exciting problems</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0F62FE&height=80&section=footer" width="100%"/>
+
+*Open to collaboration, internships, and interesting problems.*
+
 </div>
