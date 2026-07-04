@@ -51,6 +51,12 @@ from pedometer sensors to Gemini API..
 
 <table>
   <tr>
+    <td width="36">🌉</td>
+    <td><strong><a href="https://github.com/MG-B17/Bridge_X">Bridge X</a></strong></td>
+    <td>Collaborative training platform — AI team matching, real-time Supabase chat, multi-layered evaluation system, project & task management</td>
+    <td><code>Flutter</code> <code>Bloc</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
     <td width="36">🏃</td>
     <td><strong><a href="https://github.com/MG-B17/STRIDE-X">STRIDE-X</a></strong></td>
     <td>Fitness tracker — real-time pedometer sensors, offline-first Sqflite, 20 MB optimized APK, adaptive light/dark UI</td>
