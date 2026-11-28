@@ -11,13 +11,12 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-galal-17-m)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://mgb-17.netlify.app)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mostafagalalbakri@gmail.com)
+
 </div>
 
 ## About
 
-Building production-grade cross-platform apps with clean architecture,
-offline-first patterns, and AI integrations. Comfortable across the full Flutter stack
-from pedometer sensors to Gemini API..
+Building production-grade cross-platform apps with clean architecture, offline-first patterns, and AI integrations. Comfortable across the full Flutter stack from pedometer sensors to Gemini API.
 
 ---
 
@@ -46,14 +45,19 @@ from pedometer sensors to Gemini API..
 
 ---
 
-
 ## Projects
 
 <table>
   <tr>
+    <td width="36">📒</td>
+    <td><strong><a href="https://github.com/MG-B17/Daftari-App">Daftari (دفتري)</a></strong></td>
+    <td>Offline-first credit ledger — Drift/SQLite accounting, PIN &amp; biometric lock, shareable statements, Supabase cloud backup &amp; restore, Arabic RTL</td>
+    <td><code>Flutter</code> <code>Drift</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
     <td width="36">🌉</td>
     <td><strong><a href="https://github.com/MG-B17/Bridge_X">Bridge X</a></strong></td>
-    <td>Collaborative training platform — AI team matching, real-time Supabase chat, multi-layered evaluation system, project & task management</td>
+    <td>Collaborative training platform — AI team matching, real-time Supabase chat, multi-layered evaluation system, project &amp; task management</td>
     <td><code>Flutter</code> <code>Bloc</code> <code>Supabase</code></td>
   </tr>
   <tr>
@@ -63,54 +67,52 @@ from pedometer sensors to Gemini API..
     <td><code>Flutter</code> <code>Cubit</code> <code>Sqflite</code></td>
   </tr>
   <tr>
-    <td>🤖</td>
+    <td width="36">🤖</td>
     <td><strong><a href="https://github.com/MG-B17/anomatrix">Anomatrix</a></strong></td>
     <td>AI surveillance — camera monitoring, anomaly detection (theft, accidents), real-time alerts, video analysis</td>
     <td><code>Flutter</code> <code>Python</code> <code>CV</code></td>
   </tr>
   <tr>
-    <td>🍽</td>
+    <td width="36">🍽</td>
     <td><strong><a href="https://github.com/MG-B17/Meal-Planner">Meal Planner AI</a></strong></td>
     <td>Smart meal planning — Gemini AI chat, recipe search, favorites, personalized plans, MVVM feature-based arch</td>
     <td><code>Flutter</code> <code>Gemini AI</code> <code>Dio</code></td>
   </tr>
   <tr>
-    <td>🌦</td>
+    <td width="36">🌦</td>
     <td><strong><a href="https://github.com/MG-B17/ai-weather">AI Weather</a></strong></td>
     <td>Weather forecasting — Random Forest ML model, Python↔Dart bridge, Dio API, responsive cross-platform UI</td>
     <td><code>Flutter</code> <code>Python</code> <code>ML</code></td>
   </tr>
   <tr>
-    <td>🕌</td>
+    <td width="36">🕌</td>
     <td><strong><a href="https://github.com/MG-B17/Quran-App.git">Muslim App</a></strong></td>
     <td>Quran app — Arabic/English translations, prayer times, daily Adhkar, 200+ reciters, offline Sqflite storage</td>
     <td><code>Flutter</code> <code>Cubit</code> <code>Sqflite</code></td>
   </tr>
   <tr>
-    <td>🎬</td>
+    <td width="36">🎬</td>
     <td><strong><a href="https://github.com/MG-B17/Movia-App.git">Movie App</a></strong></td>
     <td>Movie browser — listings, details, search, Bloc state management, Dio API integration</td>
     <td><code>Flutter</code> <code>Bloc</code> <code>Dio</code></td>
   </tr>
 </table>
 
-
 ---
-
 
 ## Experience
 
-**Flutter Intern** · [Cellula Technologies](https://cellula.tech)
+**Flutter Intern** · [Cellula Technologies](https://cellula.tech)  
 `Feb 2025 – Apr 2025` · Remote
 
-**Mobile Development Trainee** · Information Technology Institute (ITI)
+**Mobile Development Trainee** · Information Technology Institute (ITI)  
 `Jul 2025 – Sep 2025`
 
 ---
 
 ## Education
 
-**B.Sc. Computer & Information Science**
+**B.Sc. Computer & Information Science**  
 Mansoura University · `2022 – 2026`
 
 ---
